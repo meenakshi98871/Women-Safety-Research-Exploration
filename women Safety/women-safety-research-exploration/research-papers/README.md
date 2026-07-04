@@ -8,6 +8,3 @@ This folder may later include:
 - review articles
 - technical notes
 - reference links
-
-## Notes
-All references should be added carefully with proper attribution. The purpose here is academic learning, critical review, and portfolio documentation.
